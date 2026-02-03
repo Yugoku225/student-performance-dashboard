@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Performance Dashboard</h1>
+    </header>
+
+    <main class="dashboard">
+        
+        <section class="student-panel">
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search by name..." onkeyup="filterStudents()">
+            </div>
+            
+            <table class="student-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTableBody">
+                    </tbody>
+            </table>
+        </section>
+
+        <section class="group-panel">
+            <h2>Study Group Analysis</h2>
+            
+            <div class="stats-card">
+                <div class="stat-item">
+                    <h3>Total Students</h3>
+                    <p id="totalCount">0</p>
+                </div>
+                <div class="stat-item">
+                    <h3>Average Marks</h3>
+                    <p id="averageMarks">0</p>
+                </div>
+            </div>
+
+            <h3>Selected Students</h3>
+            <ul id="studyGroupList" class="group-list">
+                <li class="empty-msg">No students added yet.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
